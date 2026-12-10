@@ -21,8 +21,8 @@ I'm interested in making imperfect real-world data trustworthy, and in turning d
 
 ### Training & Activities
 - K-Digital Training 3rd cohort (AI data analysis & full-stack), Pusan National University — *2023*
-- The 8th Busan ICT Convergence Hackathon
-- Data Analytics Foundations (Microcredential), University of Technology Sydney — *2023*
+- The 8th Busan ICT Convergence Hackathon — *2023*
+- Data Analytics Foundations (Microcredential), University of Technology Sydney — *2022*
 
 ### Certifications
 - IBM AI Engineering — Coursera, *2026*
