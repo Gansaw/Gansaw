@@ -57,5 +57,4 @@ I'm interested in making imperfect real-world data trustworthy, and in turning d
 <br>
 
 ### Contact
-[![Website](https://img.shields.io/badge/Website-gansaw.github.io-2563EB?style=flat-square&logo=googlechrome&logoColor=white)](https://gansaw.github.io/website)
-[![Gmail](https://img.shields.io/badge/Gmail-gansaw12@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:gansaw12@gmail.com)
+[![Gmail](https://img.shields.io/badge/Gmail-gansaw12@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)]
