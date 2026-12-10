@@ -1,7 +1,12 @@
 ## 👋 Welcome to Hojin Choi's GitHub
 
 ### Introduce
-Hi, I'm Hojin Choi, a Data Analyst and AI Engineer at TOMS. <br>
+## Hi, I'm HoJin Choi
+
+I am a researcher at **TOMS**, working on data analysis and deep learning models with Python and MATLAB.  
+I'm going to start an **M.S. in Information Convergence Engineering (AI major)** at **Pusan National University** in March 2027.
+
+**Research interests:** time-series data quality (missing-value & anomaly imputation) · time-series deep learning · reinforcement learning
 I work with flight data in the aerospace industry, handling everything from data analysis to machine learning and deep learning model development using Python and MATLAB. <br>
 I'm passionate about uncovering meaningful patterns in data and turning them into models that actually work in practice. <br><br>
 
