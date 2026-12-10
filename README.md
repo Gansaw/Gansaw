@@ -1,6 +1,6 @@
 ## Hi, I'm HoJin Choi
 
-AI Researcher at **TOMS**, working on data analysis and deep learning models with Python and MATLAB.  
+I'm a researcher at **TOMS**, working on data analysis and deep learning models with Python and MATLAB.  
 I'm starting an **M.S. in Information Convergence Engineering (AI major)** at **Pusan National University** in March 2027.
 
 I'm interested in making imperfect real-world data trustworthy, and in turning data patterns into models that work in practice.
@@ -36,8 +36,6 @@ I'm interested in making imperfect real-world data trustworthy, and in turning d
 **Languages & Data**  
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![MATLAB](https://img.shields.io/badge/MATLAB-0076A8?style=flat-square&logo=mathworks&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
 
 **Machine Learning & Deep Learning**  
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
@@ -48,6 +46,7 @@ I'm interested in making imperfect real-world data trustworthy, and in turning d
 ![Stable-Baselines3](https://img.shields.io/badge/Stable--Baselines3-4B8BBE?style=flat-square&logoColor=white)
 
 **Tools**  
+![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
@@ -55,4 +54,4 @@ I'm interested in making imperfect real-world data trustworthy, and in turning d
 
 ### Contact
 [![Website](https://img.shields.io/badge/Website-gansaw.github.io-2563EB?style=flat-square&logo=googlechrome&logoColor=white)](https://gansaw.github.io/website)
-[![Gmail](https://img.shields.io/badge/Gmail-gansaw12@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:gansaw12@gmail.com)
+[![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:gansaw12@gmail.com)
