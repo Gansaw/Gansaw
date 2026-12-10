@@ -3,47 +3,59 @@
 ### Introduce
 ## Hi, I'm HoJin Choi
 
-I am a researcher at **TOMS**, working on data analysis and deep learning models with Python and MATLAB.  
-I'm going to start an **M.S. in Information Convergence Engineering (AI major)** at **Pusan National University** in March 2027.
+AI Researcher at **TOMS**, working on data analysis and deep learning models with Python and MATLAB.  
+I'm starting an **M.S. in Information Convergence Engineering (AI major)** at **Pusan National University** in March 2027.
 
-**Research interests:** time-series data quality (missing-value & anomaly imputation) · time-series deep learning · reinforcement learning
-I work with flight data in the aerospace industry, handling everything from data analysis to machine learning and deep learning model development using Python and MATLAB. <br>
-I'm passionate about uncovering meaningful patterns in data and turning them into models that actually work in practice. <br><br>
+I'm interested in making imperfect real-world data trustworthy, and in turning data patterns into models that work in practice.
 
-### Profile
-+ Researcher of TOMS Company
-+ Pusan National University K-digital 3rd trainee
-+ Major in Technology & Data Engineering
-+ Pukyong National University System Management Engineering
-+ Masan Gapo High School
+**Research interests**
+- Time-series data quality — missing-value & anomaly detection and imputation
+- Time-series deep learning — RNN / Attention-based modeling and forecasting
+- Reinforcement learning for decision optimization
 
-### Activity
-+ Pusan National University K-digital 3rd Training Process
-+ The 8th Busan ICT Convergence Hackathon
-+ University of Technology Sydney - Data Analytics Foundations Microcredential
+<br>
 
-### Main Skills
-<div>
-	Languages & Data Analysis </br>
-	<img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=Python&logoColor=white" />	
-	<img src="https://img.shields.io/badge/Pandas-150458?style=flat&logo=Pandas&logoColor=white" />
-	<img src="https://img.shields.io/badge/NumPy-013243?style=flat&logo=NumPy&logoColor=white" />
-	<img src="https://img.shields.io/badge/MATLAB-0076A8?style=flat&logo=Mathworks&logoColor=white" />	
-</div>
-<div>
-	Machine Learning & Deep Learning </br>
-	<img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logo=scikit-learn&logoColor=white" />
-	<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=PyTorch&logoColor=white" />	
-</div>
-<div>
-	Reinforcement Learning </br>
-	<img src="https://img.shields.io/badge/OpenAI%20Gym-0081CB?style=flat&logo=OpenAI&logoColor=white" />
-	<img src="https://img.shields.io/badge/Stable--Baselines3-3776AB?style=flat&logo=Python&logoColor=white" />
-</div>
-<div>
-	Tools & Platforms </br>
-	<img src="https://img.shields.io/badge/Jupyter-F37626?style=flat&logo=Jupyter&logoColor=white" />		
-</div>
+### Education
+- **M.S.** Information Convergence Engineering (AI), Pusan National University — *incoming, Mar 2027*
+- **B.S.** System Management Engineering (Technology & Data Engineering), Pukyong National University — *2015 – 2023*
 
-### Contact me
-[![Gmail Badge](https://img.shields.io/badge/Gmail-ea4335?style=flat-square&logo=Gmail&logoColor=white)](mailto:gansaw12@gmail.com)
+### Experience
+- **Researcher**, TOMS — *Dec 2023 – Present*
+
+### Training & Activities
+- K-Digital Training 3rd cohort (AI data analysis & full-stack), Pusan National University — *2023*
+- The 8th Busan ICT Convergence Hackathon
+- Data Analytics Foundations (Microcredential), University of Technology Sydney — *2023*
+
+### Certifications
+- IBM AI Engineering — Coursera, *2026*
+- Google AI Essentials — Coursera, *2026*
+- Generative AI for Digital Marketing Specialization — IBM / Coursera, *2026*
+
+<br>
+
+### Tech Stack
+
+**Languages & Data**  
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![MATLAB](https://img.shields.io/badge/MATLAB-0076A8?style=flat-square&logo=mathworks&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+
+**Machine Learning & Deep Learning**  
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+
+**Reinforcement Learning**  
+![OpenAI Gym](https://img.shields.io/badge/OpenAI%20Gym-0081A5?style=flat-square&logo=openaigym&logoColor=white)
+![Stable-Baselines3](https://img.shields.io/badge/Stable--Baselines3-4B8BBE?style=flat-square&logoColor=white)
+
+**Tools**  
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+
+<br>
+
+### Contact
+[![Website](https://img.shields.io/badge/Website-gansaw.github.io-2563EB?style=flat-square&logo=googlechrome&logoColor=white)](https://gansaw.github.io/website)
+[![Gmail](https://img.shields.io/badge/Gmail-gansaw12@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:gansaw12@gmail.com)
